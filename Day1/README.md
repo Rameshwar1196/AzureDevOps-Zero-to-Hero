@@ -1,6 +1,6 @@
 # Checkout the video below for Day1
 
-[![Course Introduction](https://img.youtube.com/vi/ME06qJ2VeXA/sddefault.jpg)](https://youtu.be/ME06qJ2VeXA)
+[![Course Introduction]](https://youtu.be/ME06qJ2VeXA)
 
 
 ## What is Cloud Computing?
